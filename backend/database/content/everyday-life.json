@@ -1,0 +1,142 @@
+{
+ "slug": "everyday-life",
+ "order": 3,
+ "audience": "all",
+ "title": {
+  "az": "Gündəlik həyat",
+  "ru": "Повседневная жизнь",
+  "en": "Everyday life"
+ },
+ "intro": {
+  "az": "İlk büstqalter, cib xərcliyi, dərslər, səhər yeməyi və yox deməyi öyrənmək. Heç kimin dərsdə öyrətmədiyi şeylər.",
+  "ru": "Первый бюстгальтер, карманные деньги, учёба, завтрак и умение говорить «нет». Всё то, чему не учат на уроках.",
+  "en": "Your first bra, pocket money, study, breakfast and learning to say no. The things nobody teaches in class."
+ },
+ "articles": [
+  {
+   "slug": "choosing-your-first-bra",
+   "minutes": 3,
+   "tier": "free",
+   "title": {
+    "az": "İlk büstqalteri necə seçməli",
+    "ru": "Как выбрать первый бюстгальтер",
+    "en": "Choosing your first bra"
+   },
+   "summary": {
+    "az": "Nə vaxt lazımdır, ölçünü necə tapmalı və nəyə diqqət etməli.",
+    "ru": "Когда он нужен, как узнать размер и на что смотреть.",
+    "en": "When you need one, how to find your size and what to look for."
+   },
+   "body": {
+    "az": "Düzgün vaxt yoxdur. Rahat olmayanda, idman edəndə və ya sadəcə istəyəndə başla.\n\n## Ölçü\n\n- Lent metri döşünün altından keçir: bu, kəmər ölçüsüdür.\n- Sonra ən geniş yerindən ölç: fərq kasa ölçüsünü göstərir.\n- Mağazada mütləq geyinib yoxla.\n\n## Nəyə baxmalı\n\n- Pambıq, yumşaq, tikişsiz model.\n- Kəmər kürəyə düz oturmalı, yuxarı qalxmamalıdır.\n- Çiyinlik kəsməməli, sürüşməməlidir.\n- İdman üçün ayrıca idman topu seç.\n\nDöşlər böyüdükcə ölçü dəyişir, ona görə bir anda çox alma. Anan, bacın və ya rəfiqənlə getmək daha rahat ola bilər.",
+    "ru": "Правильного момента нет. Начинай, когда неудобно без него, когда занимаешься спортом или просто когда хочется.\n\n## Размер\n\n- Обмерь сантиметром под грудью: это размер обхвата.\n- Затем измерь по самой широкой части: разница покажет размер чашки.\n- В магазине обязательно примерь.\n\n## На что смотреть\n\n- Мягкий хлопок, модель без швов.\n- Лента должна лежать ровно и не подниматься на спине.\n- Бретельки не должны врезаться и спадать.\n- Для спорта выбери отдельный спортивный топ.\n\nГрудь растёт, размер меняется, поэтому не покупай сразу много. С мамой, сестрой или подругой идти может быть проще.",
+    "en": "There's no right time. Start when you feel uncomfortable without one, when you do sport, or simply when you want to.\n\n## Size\n\n- Measure under your breasts: that's your band size.\n- Then measure at the fullest part: the difference gives your cup size.\n- Always try it on in the shop.\n\n## What to look for\n\n- Soft cotton with no seams.\n- The band sits flat and doesn't ride up your back.\n- The straps don't dig in or slip.\n- Pick a separate sports top for sport.\n\nYour size will change as you grow, so don't buy a lot at once. Going with your mum, sister or a friend can make it easier."
+   },
+   "see_doctor": {
+    "az": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "slug": "pocket-money",
+   "minutes": 3,
+   "tier": "free",
+   "title": {
+    "az": "Cib xərcliyini idarə etmək",
+    "ru": "Как управлять карманными деньгами",
+    "en": "Managing pocket money"
+   },
+   "summary": {
+    "az": "Az pulla da plan qurmaq olar. Sadə üç hissə qaydası.",
+    "ru": "Планировать можно и с небольшой суммой. Простое правило трёх частей.",
+    "en": "You can plan even with a small amount. A simple three-part rule."
+   },
+   "body": {
+    "az": "Pulu idarə etməyi erkən öyrənən qız böyüyəndə daha müstəqil olur.\n\n## Üç hissə\n\n- Xərclə: gündəlik ehtiyaclar üçün.\n- Yığ: çox istədiyin bir şey üçün.\n- Paylaş: dostuna hədiyyə və ya yaxşı iş üçün.\n\n## Faydalı vərdişlər\n\n- Bir həftə nəyə pul xərclədiyini yaz.\n- Almazdan əvvəl bir gün gözlə.\n- Məqsədini kağıza yaz.\n\n## Onlayn diqqət\n\nKart məlumatlarını və şifrəni heç kimə vermə. Oyunlardakı alışlar və endirim linkləri tez-tez aldadıcı olur.",
+    "ru": "Девочка, которая рано учится обращаться с деньгами, вырастает более самостоятельной.\n\n## Три части\n\n- Трать: на повседневные нужды.\n- Копи: на то, чего очень хочется.\n- Делись: на подарок подруге или доброе дело.\n\n## Полезные привычки\n\n- Неделю записывай, на что уходят деньги.\n- Перед покупкой подожди один день.\n- Запиши свою цель на бумаге.\n\n## Осторожно в интернете\n\nНикому не сообщай данные карты и пароль. Покупки в играх и ссылки со скидками часто бывают обманом.",
+    "en": "A girl who learns about money early grows up more independent.\n\n## Three parts\n\n- Spend: for everyday needs.\n- Save: for something you really want.\n- Share: for a friend's gift or a good cause.\n\n## Useful habits\n\n- Write down what you spend for a week.\n- Wait a day before you buy.\n- Write your goal on paper.\n\n## Careful online\n\nNever give anyone your card details or password. In-game purchases and discount links are often traps."
+   },
+   "see_doctor": {
+    "az": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "slug": "saying-no",
+   "minutes": 3,
+   "tier": "free",
+   "title": {
+    "az": "Yox deməyi öyrənmək",
+    "ru": "Как научиться говорить «нет»",
+    "en": "Learning to say no"
+   },
+   "summary": {
+    "az": "Yaxşı qız olmaq hamıya razılaşmaq demək deyil.",
+    "ru": "Быть хорошей не значит со всеми соглашаться.",
+    "en": "Being a good girl doesn't mean agreeing with everyone."
+   },
+   "body": {
+    "az": "Çox qız başqasını incitməkdən qorxduğu üçün istəmədiyi şeyə razılaşır. Amma sənin də hisslərin önəmlidir.\n\n## Necə demək olar\n\n- Qısa de: Yox, istəmirəm.\n- Uzun izah etmək məcburiyyətində deyilsən.\n- Sakit səslə, gözlərinə baxaraq de.\n- Təkrar lazım olsa, eyni sözü yenidən de.\n\n## Çətin anlar\n\nDostun səndən ev tapşırığını köçürməyi istəyir, qrup səni birini ələ salmağa çağırır. Vaxt qazanmaq üçün de: Düşünməliyəm. Sənə pis hiss etdirən adam dost deyil.\n\nSəni təhdid edən, sirr saxlamağa məcbur edən kimsə varsa, dərhal etibar etdiyin böyüyə danış.",
+    "ru": "Многие девочки соглашаются на то, чего не хотят, потому что боятся кого-то обидеть. Но твои чувства тоже важны.\n\n## Как сказать\n\n- Коротко: «Нет, я не хочу».\n- Ты не обязана долго объяснять.\n- Говори спокойно и смотри в глаза.\n- Если нужно, повтори те же слова.\n\n## Трудные моменты\n\nПодруга просит списать домашку, компания зовёт посмеяться над кем-то. Чтобы выиграть время, скажи: «Мне надо подумать». Тот, из-за кого тебе плохо, не друг.\n\nЕсли кто-то угрожает тебе или заставляет хранить секрет, сразу расскажи взрослому, которому доверяешь.",
+    "en": "Many girls agree to things they don't want because they're scared of upsetting someone. But your feelings count too.\n\n## How to say it\n\n- Keep it short: No, I don't want to.\n- You don't owe a long explanation.\n- Say it calmly and look at them.\n- Repeat the same words if you have to.\n\n## Hard moments\n\nA friend wants to copy your homework, or a group wants you to laugh at someone. To buy time, say: I need to think. Someone who makes you feel bad isn't a friend.\n\nIf someone threatens you or makes you keep a secret, tell an adult you trust straight away."
+   },
+   "see_doctor": {
+    "az": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "slug": "study-without-stress",
+   "minutes": 3,
+   "tier": "free",
+   "title": {
+    "az": "Stressiz oxumaq",
+    "ru": "Учёба без стресса",
+    "en": "Studying without stress"
+   },
+   "summary": {
+    "az": "Çox oxumaq yox, düzgün oxumaq. İmtahanlar üçün sadə üsullar.",
+    "ru": "Не больше, а правильнее. Простые приёмы для экзаменов.",
+    "en": "Study smarter, not longer. Simple tricks for exams."
+   },
+   "body": {
+    "az": "Saatlarla oturmaq həmişə kömək etmir. Beyin qısa və müntəzəm işləyəndə daha yaxşı yadda saxlayır.\n\n## İşləyən üsullar\n\n- 25 dəqiqə oxu, 5 dəqiqə fasilə ver.\n- Oxuduqlarını kitaba baxmadan danış.\n- Telefonu başqa otağa qoy.\n- Çətin fənnə günün əvvəlində başla.\n\n## İmtahan ərəfəsi\n\nGecəni oyaq keçirmə. Yuxu yaddaş üçün dərsin bir hissəsidir. Səhər yeməyi ye və su iç.\n\nNarahatlıq normaldır. Dərindən nəfəs al, dörd saniyə nəfəs al, altı saniyə burax.",
+    "ru": "Часами сидеть не всегда полезно. Мозг лучше запоминает, когда работает коротко и регулярно.\n\n## Что работает\n\n- 25 минут учись, 5 минут отдыхай.\n- Пересказывай прочитанное, не глядя в книгу.\n- Убирай телефон в другую комнату.\n- Начинай день со сложного предмета.\n\n## Перед экзаменом\n\nНе сиди всю ночь. Сон тоже часть подготовки. Позавтракай и пей воду.\n\nВолноваться нормально. Дыши глубоко: четыре секунды вдох, шесть секунд выдох.",
+    "en": "Sitting for hours doesn't always help. Your brain remembers better in short, regular sessions.\n\n## What works\n\n- Study for 25 minutes, rest for 5.\n- Say what you've read without looking at the book.\n- Put your phone in another room.\n- Do the hardest subject first.\n\n## Before an exam\n\nDon't stay up all night. Sleep is part of revising. Eat breakfast and drink water.\n\nFeeling nervous is normal. Breathe in for four seconds and out for six."
+   },
+   "see_doctor": {
+    "az": "Narahatlıq yuxuna, yeməyinə mane olursa və ya səni məktəbə getməkdən saxlayırsa, etibar etdiyin böyüklə danış və psixoloqa yaz.",
+    "ru": "Если тревога мешает спать, есть или ходить в школу, поговори со взрослым и напиши психологу.",
+    "en": "If worry stops you sleeping, eating or going to school, talk to an adult you trust and write to a psychologist."
+   }
+  },
+  {
+   "slug": "easy-breakfasts",
+   "minutes": 2,
+   "tier": "free",
+   "title": {
+    "az": "10 dəqiqəlik səhər yeməkləri",
+    "ru": "Завтраки за 10 минут",
+    "en": "Ten-minute breakfasts"
+   },
+   "summary": {
+    "az": "Özün hazırlaya biləcəyin dörd sadə və doyurucu səhər yeməyi.",
+    "ru": "Четыре простых и сытных завтрака, которые ты приготовишь сама.",
+    "en": "Four simple, filling breakfasts you can make yourself."
+   },
+   "body": {
+    "az": "Səhər yeməyi dərsdə diqqəti saxlamağa kömək edir. Mürəkkəb olmasına ehtiyac yoxdur.\n\n## Dörd ideya\n\n- Pendir, pomidor və xiyar ilə çörək.\n- Qaynadılmış yumurta və bir meyvə.\n- Süd ilə sıyıq, üstünə banan və bal.\n- Qatıq, qoz və alma dilimləri.\n\n## Mətbəxdə\n\nBıçaq və ocaqla diqqətli ol. Əllərini yu. Vaxtın yoxdursa, axşamdan hazırla: meyvə və qoz çantada da qala bilər.",
+    "ru": "Завтрак помогает держать внимание на уроках. Он не должен быть сложным.\n\n## Четыре идеи\n\n- Хлеб с сыром, помидором и огурцом.\n- Варёное яйцо и фрукт.\n- Каша на молоке с бананом и мёдом.\n- Йогурт с орехами и яблоком.\n\n## На кухне\n\nОсторожно с ножом и плитой. Мой руки. Если нет времени, приготовь с вечера: фрукты и орехи можно взять с собой.",
+    "en": "Breakfast helps you stay focused in class. It doesn't have to be complicated.\n\n## Four ideas\n\n- Bread with cheese, tomato and cucumber.\n- A boiled egg and a piece of fruit.\n- Porridge with banana and honey.\n- Yogurt with nuts and apple slices.\n\n## In the kitchen\n\nTake care with knives and the hob. Wash your hands. Short on time? Prepare it the night before. Fruit and nuts travel well."
+   },
+   "see_doctor": {
+    "az": "",
+    "ru": "",
+    "en": ""
+   }
+  }
+ ]
+}

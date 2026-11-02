@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/opt/homebrew/Cellar/php@8.3/8.3.36/bin/php",
+            "args": [
+                "/Users/artorash/dev/fullstack-projects/entrepreneurship-app/backend/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "number": "103",
+  "name": {
+   "az": "Təcili tibbi yardım",
+   "ru": "Скорая помощь",
+   "en": "Ambulance"
+  },
+  "text": {
+   "az": "Güclü qanaxma, huşunu itirmə, dözülməz ağrı.",
+   "ru": "Сильное кровотечение, обморок, невыносимая боль.",
+   "en": "Heavy bleeding, fainting, unbearable pain."
+  }
+ },
+ {
+  "number": "112",
+  "name": {
+   "az": "Fövqəladə hallar",
+   "ru": "Экстренная служба",
+   "en": "Emergency service"
+  },
+  "text": {
+   "az": "İstənilən təcili vəziyyət.",
+   "ru": "Любая чрезвычайная ситуация.",
+   "en": "Any emergency."
+  }
+ },
+ {
+  "number": "102",
+  "name": {
+   "az": "Polis",
+   "ru": "Полиция",
+   "en": "Police"
+  },
+  "text": {
+   "az": "Təhlükə altındasansa.",
+   "ru": "Если тебе угрожает опасность.",
+   "en": "If you are in danger."
+  }
+ },
+ {
+  "number": "116 111",
+  "name": {
+   "az": "Uşaq Qaynar Xətti",
+   "ru": "Детская горячая линия",
+   "en": "Child Helpline"
+  },
+  "text": {
+   "az": "18 yaşınadək uşaqlar üçün psixoloji və hüquqi dəstək.",
+   "ru": "Психологическая и юридическая поддержка для детей до 18 лет.",
+   "en": "Psychological and legal support for under-18s."
+  }
+ },
+ {
+  "number": "860",
+  "name": {
+   "az": "Dəstək xətti",
+   "ru": "Линия поддержки",
+   "en": "Support line"
+  },
+  "text": {
+   "az": "Məişət və gender zorakılığı. Mobildən: 012 860.",
+   "ru": "Домашнее и гендерное насилие. С мобильного: 012 860.",
+   "en": "Domestic and gender-based violence. From a mobile: 012 860."
+  }
+ }
+]

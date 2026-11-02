@@ -1,0 +1,1227 @@
+{
+ "meta": {
+  "az": "hər qızın böyük bacısı",
+  "ru": "старшая сестра для каждой девочки",
+  "en": "a big sister for every girl"
+ },
+ "metaLong": {
+  "az": "Qızlar və qadınlar üçün etibarlı sağlamlıq bələdçisi, məsləhətçilər və çatdırılmalı mağaza.",
+  "ru": "Надёжный гид по здоровью для девочек и женщин, консультанты и магазин с доставкой.",
+  "en": "A trustworthy health guide for girls and women, with consultants and a delivered shop."
+ },
+ "nav.guide": {
+  "az": "Bələdçi",
+  "ru": "Гид",
+  "en": "Guide"
+ },
+ "nav.ask": {
+  "az": "Soruş",
+  "ru": "Спросить",
+  "en": "Ask"
+ },
+ "nav.shop": {
+  "az": "Mağaza",
+  "ru": "Магазин",
+  "en": "Shop"
+ },
+ "nav.plans": {
+  "az": "Planlar",
+  "ru": "Тарифы",
+  "en": "Plans"
+ },
+ "nav.account": {
+  "az": "Hesab",
+  "ru": "Аккаунт",
+  "en": "Account"
+ },
+ "nav.login": {
+  "az": "Daxil ol",
+  "ru": "Войти",
+  "en": "Log in"
+ },
+ "nav.console": {
+  "az": "Sorğular",
+  "ru": "Обращения",
+  "en": "Inbox"
+ },
+ "demo": {
+  "az": "Nümayiş versiyası. Həkim məsləhətini əvəz etmir, burada şəxsi məlumat yazma.",
+  "ru": "Демоверсия. Не заменяет врача, не вводите здесь личные данные.",
+  "en": "Demo version. Not a substitute for a doctor. Please don't enter personal details."
+ },
+ "home.h1": {
+  "az": "Hər qızın böyük bacısı olmalıdır.",
+  "ru": "У каждой девочки должна быть старшая сестра.",
+  "en": "Every girl should have a big sister."
+ },
+ "home.lead": {
+  "az": "İlk aybaşından saç hörməyə, dəri baxımından dostluğa qədər böyük bacından soruşacağın hər şey. Sadə dildə, şayiəsiz və üç dildə. Cavabı tapmasan, real mütəxəssisdən soruş.",
+  "ru": "От первых месячных до косичек, от ухода за кожей до дружбы: всё, о чём ты спросила бы старшую сестру. Простым языком, без слухов, на трёх языках. Не нашла ответ – спроси живого специалиста.",
+  "en": "From your first period to braids, from skin care to friendships, everything you'd ask a big sister. Plain words, no rumours, three languages. If you can't find the answer, ask a real specialist."
+ },
+ "home.cta": {
+  "az": "Bələdçini aç",
+  "ru": "Открыть гид",
+  "en": "Open the guide"
+ },
+ "home.problemH": {
+  "az": "İnternet qızlara kömək etmir.",
+  "ru": "Интернет девочкам не помогает.",
+  "en": "The internet is not helping girls."
+ },
+ "home.problem": {
+  "az": "On iki yaşında qızın yüz sualı olur: saçımı necə hörüm, üzümə nə sürüm, bu normaldırmı? Axtarışda isə forumlar, reklam, qorxu hekayələri və təhlükəli məsləhətlər çıxır. Evdə soruşmaq çətindir, böyük bacısı isə hər qızın yoxdur. Baji məhz bu boşluq üçündür.",
+  "ru": "В двенадцать лет у девочки сто вопросов: как заплести косу, что делать с кожей, это нормально? А в поиске форумы, реклама, страшилки и опасные советы. Дома спросить трудно, а старшая сестра есть не у всех. Baji создан именно для этого.",
+  "en": "At twelve, a girl has a hundred questions: how do I braid my hair, what do I put on my skin, is this normal? Search brings up forums, ads, horror stories and dangerous tips. It's hard to ask at home, and not every girl has a big sister. Baji exists for that gap."
+ },
+ "home.howH": {
+  "az": "Əvvəl oxu, sonra soruş.",
+  "ru": "Сначала прочитай, потом спроси.",
+  "en": "Read first, then ask."
+ },
+ "home.how.0.0": {
+  "az": "Tap",
+  "ru": "Найди",
+  "en": "Find"
+ },
+ "home.how.0.1": {
+  "az": "Yetmişdən çox mövzu doqquz fəsildə, yaşa görə düzülüb. Cavablar qısadır və lazım olanda nə vaxt həkimə getməli olduğunu deyir.",
+  "ru": "Больше семидесяти тем в девяти главах, по возрасту. Ответы короткие, а когда нужно, подскажут, пора ли к врачу.",
+  "en": "More than seventy topics in nine chapters, sorted by age. Answers are short and, when it matters, tell you when to see a doctor."
+ },
+ "home.how.1.0": {
+  "az": "Soruş",
+  "ru": "Спроси",
+  "en": "Ask"
+ },
+ "home.how.1.1": {
+  "az": "Cavab tapmasan, məsləhətçiyə, psixoloqa və ya ginekoloqa yaz. Onlar sənin adını yox, yalnız ləqəbini görür.",
+  "ru": "Не нашла ответ – напиши консультанту, психологу или гинекологу. Они видят не имя, а только твой ник.",
+  "en": "Nothing fits? Write to an advisor, a psychologist or a gynecologist. They see your nickname, never your name."
+ },
+ "home.how.2.0": {
+  "az": "Sifariş et",
+  "ru": "Закажи",
+  "en": "Order"
+ },
+ "home.how.2.1": {
+  "az": "Lazım olan vasitələri mağazadan al. Bakıya və rayonlara, adı yazılmamış sadə qablaşdırmada çatdırırıq.",
+  "ru": "Всё нужное есть в магазине. Доставляем по Баку и в регионы в простой упаковке без надписей.",
+  "en": "Get what you need from the shop, delivered across Baku and the regions in plain, unmarked packaging."
+ },
+ "home.chaptersH": {
+  "az": "Bir ömrün fəsilləri",
+  "ru": "Главы одной жизни",
+  "en": "The chapters of a life"
+ },
+ "home.chaptersLead": {
+  "az": "Əsas oxucularımız yeniyetmə qızlardır, amma suallar on üç yaşında bitmir.",
+  "ru": "Главные наши читательницы – девочки-подростки, но вопросы не заканчиваются в тринадцать.",
+  "en": "Teen girls are who we write for first, but the questions don't stop at thirteen."
+ },
+ "home.othersH": {
+  "az": "Tək qızlar üçün deyil.",
+  "ru": "Не только для девочек.",
+  "en": "Not only for girls."
+ },
+ "home.others": {
+  "az": "Qızının saçını hörməyi öyrənmək istəyən ata, sevdiyi qızı başa düşmək istəyən oğlan, anasına kömək edən övlad. Onlar üçün ayrıca fəsil var.",
+  "ru": "Папа, который учится заплетать дочке косы. Парень, который хочет её понять. Дети, которые помогают маме. Для них есть отдельная глава.",
+  "en": "The dad learning to braid his daughter's hair. The boyfriend who wants to understand her. The son or daughter helping their mum. They have a chapter too."
+ },
+ "home.othersCta": {
+  "az": "Qayğı göstərənlər üçün",
+  "ru": "Для тех, кто заботится",
+  "en": "For those who care"
+ },
+ "home.shareH": {
+  "az": "Gəlirimizin 10%-i qızların sağlamlığına gedir.",
+  "ru": "10% выручки идёт на здоровье девочек.",
+  "en": "10% of our revenue goes to girls' health."
+ },
+ "home.share": {
+  "az": "Baji biznesdir: abunə və mağaza ilə qazanır. Hər manatın on qəpiyini isə məktəblərə gigiyena vasitələrinə və qadın sağlamlığı proqramlarına ayırır.",
+  "ru": "Baji – это бизнес: мы зарабатываем на подписке и магазине. А десять копеек с каждого маната идут на средства гигиены для школ и программы женского здоровья.",
+  "en": "Baji is a business: it earns from subscriptions and the shop. Ten qəpik of every manat then goes to hygiene supplies for schools and women's health programmes."
+ },
+ "guide.title": {
+  "az": "Bələdçi",
+  "ru": "Гид",
+  "en": "Guide"
+ },
+ "guide.lead": {
+  "az": "Sualını yaz və ya fəsildən başla.",
+  "ru": "Напиши свой вопрос или начни с главы.",
+  "en": "Type your question or start with a chapter."
+ },
+ "guide.search": {
+  "az": "Nə axtarırsan? Məsələn, hörük necə hörülür",
+  "ru": "Что ищешь? Например, как заплести косу",
+  "en": "What are you looking for? Try how to braid"
+ },
+ "guide.searching": {
+  "az": "Axtarılır...",
+  "ru": "Ищем...",
+  "en": "Searching..."
+ },
+ "guide.none": {
+  "az": "Bu mövzuda məqalə tapmadıq. Məsləhətçidən soruş.",
+  "ru": "Статей на эту тему нет. Спроси консультанта.",
+  "en": "No article on that yet. Ask a consultant."
+ },
+ "guide.min": {
+  "az": "dəq",
+  "ru": "мин",
+  "en": "min"
+ },
+ "guide.articles": {
+  "az": "məqalə",
+  "ru": "статей",
+  "en": "articles"
+ },
+ "guide.adultNote": {
+  "az": "Bu fəsil böyüklər üçün yazılıb, amma hər kəs oxuya bilər. 18 yaşın yoxdursa və kimsə səni nəyəsə məcbur edirsə, bu sənin günahın deyil: 116 111 nömrəsinə zəng et.",
+  "ru": "Эта глава написана для взрослых, но читать её может каждый. Если тебе нет 18 и тебя к чему-то принуждают, это не твоя вина: звони 116 111.",
+  "en": "This chapter is written for adults, but anyone can read it. If you are under 18 and someone is pressuring you into anything, it is not your fault: call 116 111."
+ },
+ "guide.plus": {
+  "az": "Plus",
+  "ru": "Plus",
+  "en": "Plus"
+ },
+ "guide.doctor": {
+  "az": "Nə vaxt həkimə getməli",
+  "ru": "Когда идти к врачу",
+  "en": "When to see a doctor"
+ },
+ "guide.more": {
+  "az": "Bu fəsildə daha",
+  "ru": "Ещё в этой главе",
+  "en": "More in this chapter"
+ },
+ "guide.stuck": {
+  "az": "Cavabını tapmadın?",
+  "ru": "Не нашла ответ?",
+  "en": "Didn't find your answer?"
+ },
+ "guide.stuckCta": {
+  "az": "İnsandan soruş",
+  "ru": "Спросить человека",
+  "en": "Ask a person"
+ },
+ "guide.wallH": {
+  "az": "Bu dərin bələdçi Plus planındadır",
+  "ru": "Этот подробный гид входит в Plus",
+  "en": "This in-depth guide is part of Plus"
+ },
+ "guide.wallBody": {
+  "az": "Bütün əsas və təhlükəsizlik mövzuları pulsuzdur. Daha ətraflı bələdçilər Plus və Pro ilə açılır.",
+  "ru": "Все базовые темы и темы безопасности бесплатны. Подробные гиды открываются в Plus и Pro.",
+  "en": "All the basics and all safety topics are free. In-depth guides open with Plus and Pro."
+ },
+ "guide.wallCta": {
+  "az": "Planlara bax",
+  "ru": "Смотреть тарифы",
+  "en": "See plans"
+ },
+ "ask.title": {
+  "az": "Soruş",
+  "ru": "Спросить",
+  "en": "Ask"
+ },
+ "ask.lead": {
+  "az": "Yaz, məsləhətçi cavab versin. Ad lazım deyil.",
+  "ru": "Напиши, и консультант ответит. Имя не нужно.",
+  "en": "Write and a consultant will reply. No name needed."
+ },
+ "ask.label": {
+  "az": "Nə baş verir?",
+  "ru": "Что происходит?",
+  "en": "What's going on?"
+ },
+ "ask.placeholder": {
+  "az": "Öz sözlərinlə yaz. Burada axmaq sual yoxdur.",
+  "ru": "Напиши своими словами. Глупых вопросов здесь нет.",
+  "en": "Use your own words. There are no silly questions here."
+ },
+ "ask.look": {
+  "az": "Bələdçidə axtar",
+  "ru": "Искать в гиде",
+  "en": "Search the guide"
+ },
+ "ask.found": {
+  "az": "Bunlar kömək edə bilər",
+  "ru": "Это может помочь",
+  "en": "These might help"
+ },
+ "ask.notFound": {
+  "az": "Bələdçidə buna uyğun məqalə tapmadıq.",
+  "ru": "Подходящих статей в гиде нет.",
+  "en": "We couldn't find a matching article."
+ },
+ "ask.notHelped": {
+  "az": "Kömək etmədi, insanla danışmaq istəyirəm",
+  "ru": "Не помогло, хочу поговорить с человеком",
+  "en": "That didn't help, I want to talk to a person"
+ },
+ "ask.pick": {
+  "az": "Kimə yazaq?",
+  "ru": "Кому написать?",
+  "en": "Who should we write to?"
+ },
+ "ask.years": {
+  "az": "il təcrübə",
+  "ru": "лет опыта",
+  "en": "years' experience"
+ },
+ "ask.send": {
+  "az": "Göndər",
+  "ru": "Отправить",
+  "en": "Send"
+ },
+ "ask.sending": {
+  "az": "Göndərilir...",
+  "ru": "Отправляем...",
+  "en": "Sending..."
+ },
+ "ask.pro": {
+  "az": "Pro planında",
+  "ru": "В тарифе Pro",
+  "en": "On the Pro plan"
+ },
+ "ask.unlimited": {
+  "az": "Söhbət limiti yoxdur",
+  "ru": "Чаты без лимита",
+  "en": "No chat limit"
+ },
+ "ask.guest": {
+  "az": "Məsləhətçiyə yazmaq üçün hesab aç. Ad lazım deyil, ləqəb kifayətdir.",
+  "ru": "Чтобы написать консультанту, создай аккаунт. Имя не нужно, хватит ника.",
+  "en": "Create an account to write to a consultant. No name needed, a nickname is enough."
+ },
+ "ask.register": {
+  "az": "Hesab aç",
+  "ru": "Создать аккаунт",
+  "en": "Create account"
+ },
+ "ask.mine": {
+  "az": "Söhbətlərim",
+  "ru": "Мои чаты",
+  "en": "My chats"
+ },
+ "ask.empty": {
+  "az": "Hələ söhbət yoxdur.",
+  "ru": "Чатов пока нет.",
+  "en": "No chats yet."
+ },
+ "ask.limit": {
+  "az": "Bu ayın söhbətləri bitib. Plus və ya Pro planı ilə davam edə bilərsən.",
+  "ru": "Чаты на этот месяц закончились. Можно продолжить с Plus или Pro.",
+  "en": "You've used this month's chats. Plus or Pro will keep you going."
+ },
+ "ask.needsPro": {
+  "az": "Ginekoloqlarla söhbət Pro planındadır.",
+  "ru": "Чаты с гинекологами входят в Pro.",
+  "en": "Chats with gynecologists are part of Pro."
+ },
+ "ask.urgent": {
+  "az": "Təcili vəziyyət? Burada gözləmə, dərhal yardıma zəng et.",
+  "ru": "Срочно? Не жди ответа здесь, сразу звони.",
+  "en": "Urgent? Don't wait for a reply here, call for help now."
+ },
+ "ask.urgentLink": {
+  "az": "Təcili nömrələr",
+  "ru": "Экстренные номера",
+  "en": "Emergency numbers"
+ },
+ "ask.status.waiting": {
+  "az": "Cavab gözlənilir",
+  "ru": "Ждём ответа",
+  "en": "Waiting for reply"
+ },
+ "ask.status.answered": {
+  "az": "Cavablandı",
+  "ru": "Есть ответ",
+  "en": "Answered"
+ },
+ "ask.status.closed": {
+  "az": "Bağlandı",
+  "ru": "Закрыт",
+  "en": "Closed"
+ },
+ "ask.write": {
+  "az": "Mesaj yaz...",
+  "ru": "Написать сообщение...",
+  "en": "Write a message..."
+ },
+ "ask.closedNote": {
+  "az": "Bu söhbət bağlanıb.",
+  "ru": "Этот чат закрыт.",
+  "en": "This chat is closed."
+ },
+ "ask.close": {
+  "az": "Söhbəti bağla",
+  "ru": "Закрыть чат",
+  "en": "Close chat"
+ },
+ "ask.kinds.advisor": {
+  "az": "Sağlamlıq məsləhətçisi",
+  "ru": "Консультант по здоровью",
+  "en": "Health advisor"
+ },
+ "ask.kinds.psychologist": {
+  "az": "Psixoloq",
+  "ru": "Психолог",
+  "en": "Psychologist"
+ },
+ "ask.kinds.midwife": {
+  "az": "Mama",
+  "ru": "Акушерка",
+  "en": "Midwife"
+ },
+ "ask.kinds.gynecologist": {
+  "az": "Ginekoloq",
+  "ru": "Гинеколог",
+  "en": "Gynecologist"
+ },
+ "ask.sample": {
+  "az": "Nümunə profil",
+  "ru": "Демо-профиль",
+  "en": "Sample profile"
+ },
+ "ask.clinicsH": {
+  "az": "Müayinə lazımdır?",
+  "ru": "Нужен осмотр?",
+  "en": "Need an examination?"
+ },
+ "ask.clinics": {
+  "az": "Bəzi şeylər yalnız həkim otağında həll olunur. Etibarlı klinikalara yönləndiririk.",
+  "ru": "Некоторые вопросы решаются только в кабинете врача. Мы направим в надёжные клиники.",
+  "en": "Some things can only be sorted in a doctor's room. We'll refer you to clinics we trust."
+ },
+ "ask.clinicsCta": {
+  "az": "Klinikalar",
+  "ru": "Клиники",
+  "en": "Clinics"
+ },
+ "clinics.title": {
+  "az": "Klinikalar",
+  "ru": "Клиники",
+  "en": "Clinics"
+ },
+ "clinics.lead": {
+  "az": "Ginekoloq və klinika tərəfdaşlarımız. Nümayiş üçün nümunə siyahıdır.",
+  "ru": "Наши партнёры: гинекологи и клиники. Для демо это примерный список.",
+  "en": "Our gynecologist and clinic partners. This is a sample list for the demo."
+ },
+ "clinics.sample": {
+  "az": "Real tərəfdaşlar müqavilədən sonra əlavə olunacaq.",
+  "ru": "Настоящие партнёры появятся после подписания договоров.",
+  "en": "Real partners will be added once contracts are signed."
+ },
+ "shop.title": {
+  "az": "Mağaza",
+  "ru": "Магазин",
+  "en": "Shop"
+ },
+ "shop.lead": {
+  "az": "Bakıda satılan real məhsullar. Bakıya {baku}, rayonlara {regions}, {free}-dan çatdırılma pulsuz. Qablaşdırma adsızdır.",
+  "ru": "Настоящие товары из магазинов Баку. По Баку {baku}, в регионы {regions}, от {free} доставка бесплатна. Упаковка без надписей.",
+  "en": "Real products from shops in Baku. {baku} to Baku, {regions} to the regions, free from {free}. Packaging is unmarked."
+ },
+ "shop.all": {
+  "az": "Hamısı",
+  "ru": "Все",
+  "en": "All"
+ },
+ "shop.add": {
+  "az": "Səbətə at",
+  "ru": "В корзину",
+  "en": "Add to cart"
+ },
+ "shop.added": {
+  "az": "Səbətdədir",
+  "ru": "В корзине",
+  "en": "In your cart"
+ },
+ "shop.cart": {
+  "az": "Səbət",
+  "ru": "Корзина",
+  "en": "Cart"
+ },
+ "shop.empty": {
+  "az": "Səbət boşdur.",
+  "ru": "Корзина пуста.",
+  "en": "Your cart is empty."
+ },
+ "shop.browse": {
+  "az": "Mağazaya keç",
+  "ru": "В магазин",
+  "en": "Go to shop"
+ },
+ "shop.remove": {
+  "az": "Sil",
+  "ru": "Убрать",
+  "en": "Remove"
+ },
+ "shop.subtotal": {
+  "az": "Məbləğ",
+  "ru": "Сумма",
+  "en": "Subtotal"
+ },
+ "shop.discount": {
+  "az": "Plan endirimi",
+  "ru": "Скидка по тарифу",
+  "en": "Plan discount"
+ },
+ "shop.delivery": {
+  "az": "Çatdırılma",
+  "ru": "Доставка",
+  "en": "Delivery"
+ },
+ "shop.total": {
+  "az": "Cəmi",
+  "ru": "Итого",
+  "en": "Total"
+ },
+ "shop.free": {
+  "az": "Pulsuz",
+  "ru": "Бесплатно",
+  "en": "Free"
+ },
+ "shop.checkout": {
+  "az": "Çatdırılma",
+  "ru": "Доставка",
+  "en": "Delivery"
+ },
+ "shop.recipient": {
+  "az": "Alan",
+  "ru": "Получатель",
+  "en": "Recipient"
+ },
+ "shop.phone": {
+  "az": "Telefon",
+  "ru": "Телефон",
+  "en": "Phone"
+ },
+ "shop.zone": {
+  "az": "Haraya",
+  "ru": "Куда",
+  "en": "Where to"
+ },
+ "shop.baku": {
+  "az": "Bakı",
+  "ru": "Баку",
+  "en": "Baku"
+ },
+ "shop.regions": {
+  "az": "Rayonlar",
+  "ru": "Регионы",
+  "en": "Regions"
+ },
+ "shop.address": {
+  "az": "Ünvan",
+  "ru": "Адрес",
+  "en": "Address"
+ },
+ "shop.note": {
+  "az": "Kuryer üçün qeyd (istəyə görə)",
+  "ru": "Комментарий курьеру (необязательно)",
+  "en": "Note for the courier (optional)"
+ },
+ "shop.pay": {
+  "az": "Ödəniş: çatdırılanda nağd və ya kartla.",
+  "ru": "Оплата при получении: наличными или картой.",
+  "en": "Pay on delivery, by cash or card."
+ },
+ "shop.place": {
+  "az": "Sifarişi təsdiqlə",
+  "ru": "Подтвердить заказ",
+  "en": "Place order"
+ },
+ "shop.guest": {
+  "az": "Sifariş üçün hesaba daxil ol.",
+  "ru": "Войди в аккаунт, чтобы заказать.",
+  "en": "Log in to place an order."
+ },
+ "shop.done": {
+  "az": "Sifariş qəbul edildi.",
+  "ru": "Заказ принят.",
+  "en": "Order placed."
+ },
+ "shop.doneBody": {
+  "az": "Bu nümayiş sifarişidir: real çatdırılma olmayacaq və pul alınmır.",
+  "ru": "Это демо-заказ: доставки не будет, деньги не взимаются.",
+  "en": "This is a demo order: nothing will be delivered and no money is taken."
+ },
+ "shop.orders": {
+  "az": "Sifarişlərim",
+  "ru": "Мои заказы",
+  "en": "My orders"
+ },
+ "shop.order": {
+  "az": "Sifariş",
+  "ru": "Заказ",
+  "en": "Order"
+ },
+ "shop.statuses.placed": {
+  "az": "Qəbul edildi",
+  "ru": "Принят",
+  "en": "Placed"
+ },
+ "plans.title": {
+  "az": "Planlar",
+  "ru": "Тарифы",
+  "en": "Plans"
+ },
+ "plans.lead": {
+  "az": "Əsas biliklər pulsuz qalır. Pul, daha çox insan köməyi üçündür.",
+  "ru": "Базовые знания остаются бесплатными. Платишь за живую помощь.",
+  "en": "The basics stay free. You pay for more human help."
+ },
+ "plans.month": {
+  "az": "ay",
+  "ru": "мес",
+  "en": "mo"
+ },
+ "plans.rows.library": {
+  "az": "Əsas bələdçilər və təhlükəsizlik mövzuları",
+  "ru": "Базовые гиды и темы безопасности",
+  "en": "Core guides and safety topics"
+ },
+ "plans.rows.deep": {
+  "az": "Dərin bələdçilər",
+  "ru": "Подробные гиды",
+  "en": "In-depth guides"
+ },
+ "plans.rows.chats": {
+  "az": "Məsləhətçi və psixoloqla söhbət",
+  "ru": "Чаты с консультантом и психологом",
+  "en": "Chats with advisors and psychologists"
+ },
+ "plans.rows.gyn": {
+  "az": "Ginekoloqla söhbət",
+  "ru": "Чаты с гинекологом",
+  "en": "Chats with gynecologists"
+ },
+ "plans.rows.discount": {
+  "az": "Mağaza endirimi",
+  "ru": "Скидка в магазине",
+  "en": "Shop discount"
+ },
+ "plans.rows.delivery": {
+  "az": "Pulsuz çatdırılma",
+  "ru": "Бесплатная доставка",
+  "en": "Free delivery"
+ },
+ "plans.unlimited": {
+  "az": "limitsiz",
+  "ru": "без лимита",
+  "en": "unlimited"
+ },
+ "plans.current": {
+  "az": "Hazırkı plan",
+  "ru": "Твой тариф",
+  "en": "Current plan"
+ },
+ "plans.choose": {
+  "az": "Seç",
+  "ru": "Выбрать",
+  "en": "Choose"
+ },
+ "plans.guest": {
+  "az": "Hesab aç",
+  "ru": "Создать аккаунт",
+  "en": "Create account"
+ },
+ "plans.demo": {
+  "az": "Nümayiş rejimi: kart məlumatı istənilmir, pul çıxılmır.",
+  "ru": "Демо-режим: данные карты не нужны, деньги не списываются.",
+  "en": "Demo mode: no card needed and no money is charged."
+ },
+ "plans.share": {
+  "az": "Gəlirin 10%-i qızların sağlamlığı proqramlarına ayrılır.",
+  "ru": "10% выручки идёт на программы здоровья девочек.",
+  "en": "10% of revenue goes to girls' health programmes."
+ },
+ "help.title": {
+  "az": "Təcili kömək",
+  "ru": "Срочная помощь",
+  "en": "Urgent help"
+ },
+ "help.lead": {
+  "az": "Təhlükədəsənsə və ya vəziyyət pisləşirsə, tətbiqdə cavab gözləmə.",
+  "ru": "Если ты в опасности или становится хуже, не жди ответа в приложении.",
+  "en": "If you are in danger or getting worse, don't wait for a reply in the app."
+ },
+ "help.verify": {
+  "az": "Nömrələr rəsmi mənbələrdən götürülüb, istifadəyə verməzdən əvvəl yenidən yoxlanılacaq.",
+  "ru": "Номера взяты из официальных источников и будут повторно проверены перед запуском.",
+  "en": "Numbers come from official sources and will be rechecked before launch."
+ },
+ "auth.login": {
+  "az": "Daxil ol",
+  "ru": "Войти",
+  "en": "Log in"
+ },
+ "auth.register": {
+  "az": "Hesab aç",
+  "ru": "Создать аккаунт",
+  "en": "Create account"
+ },
+ "auth.email": {
+  "az": "E-poçt",
+  "ru": "Эл. почта",
+  "en": "Email"
+ },
+ "auth.password": {
+  "az": "Şifrə",
+  "ru": "Пароль",
+  "en": "Password"
+ },
+ "auth.nickname": {
+  "az": "Ləqəb",
+  "ru": "Ник",
+  "en": "Nickname"
+ },
+ "auth.nicknameHint": {
+  "az": "Əsl adını yazmaq lazım deyil. Məsləhətçilər yalnız bunu görür.",
+  "ru": "Настоящее имя не нужно. Консультанты видят только ник.",
+  "en": "You don't need your real name. Consultants only see this."
+ },
+ "auth.age": {
+  "az": "Yaş qrupu",
+  "ru": "Возраст",
+  "en": "Age group"
+ },
+ "auth.under14": {
+  "az": "14-dən kiçik",
+  "ru": "Младше 14",
+  "en": "Under 14"
+ },
+ "auth.teen": {
+  "az": "14–17",
+  "ru": "14–17",
+  "en": "14–17"
+ },
+ "auth.adult": {
+  "az": "18 və yuxarı",
+  "ru": "18 и старше",
+  "en": "18 or over"
+ },
+ "auth.reader": {
+  "az": "Baji-ni kim üçün istifadə edirsən?",
+  "ru": "Для кого тебе Baji?",
+  "en": "Who is Baji for?"
+ },
+ "auth.self": {
+  "az": "Özüm üçün",
+  "ru": "Для себя",
+  "en": "Me"
+ },
+ "auth.parent": {
+  "az": "Valideynəm",
+  "ru": "Я родитель",
+  "en": "I'm a parent"
+ },
+ "auth.partner": {
+  "az": "Həyat yoldaşı və ya sevgiliyəm",
+  "ru": "Я муж или парень",
+  "en": "I'm a partner"
+ },
+ "auth.other": {
+  "az": "Başqa",
+  "ru": "Другое",
+  "en": "Someone else"
+ },
+ "auth.noAccount": {
+  "az": "Hesabın yoxdur?",
+  "ru": "Нет аккаунта?",
+  "en": "No account yet?"
+ },
+ "auth.hasAccount": {
+  "az": "Artıq hesabın var?",
+  "ru": "Уже есть аккаунт?",
+  "en": "Already have an account?"
+ },
+ "auth.bad": {
+  "az": "E-poçt və ya şifrə səhvdir.",
+  "ru": "Неверная почта или пароль.",
+  "en": "Wrong email or password."
+ },
+ "auth.error": {
+  "az": "Nəsə alınmadı. Məlumatları yoxla.",
+  "ru": "Что-то пошло не так. Проверь данные.",
+  "en": "Something went wrong. Check your details."
+ },
+ "auth.taken": {
+  "az": "Bu e-poçt artıq istifadə olunub.",
+  "ru": "Эта почта уже используется.",
+  "en": "That email is already in use."
+ },
+ "auth.acceptAnd": {
+  "az": " və ",
+  "ru": " и ",
+  "en": " and "
+ },
+ "auth.acceptEnd": {
+  "az": " ilə razıyam. 14 yaşdan kiçiksənsə, valideynin və ya qəyyumun icazə verməlidir.",
+  "ru": ": принимаю. Если тебе меньше 14 лет, нужно разрешение родителя или опекуна.",
+  "en": ": I agree. If you are under 14, a parent or guardian must give permission."
+ },
+ "auth.deleteAccount": {
+  "az": "Hesabı sil",
+  "ru": "Удалить аккаунт",
+  "en": "Delete account"
+ },
+ "auth.deleteConfirm": {
+  "az": "Hesabın, söhbətlərin və sifarişlərin həmişəlik silinəcək. Bu geri qaytarılmır.",
+  "ru": "Аккаунт, чаты и заказы будут удалены навсегда. Это нельзя отменить.",
+  "en": "Your account, chats and orders will be permanently deleted. This can't be undone."
+ },
+ "auth.cancel": {
+  "az": "Ləğv et",
+  "ru": "Отмена",
+  "en": "Cancel"
+ },
+ "auth.demoH": {
+  "az": "Demo hesabına daxil ol",
+  "ru": "Войти в демо-аккаунт",
+  "en": "Log in to a demo account"
+ },
+ "auth.demoMembers": {
+  "az": "Üzvlər",
+  "ru": "Участницы",
+  "en": "Members"
+ },
+ "auth.demoStaff": {
+  "az": "Məsləhətçilər",
+  "ru": "Консультанты",
+  "en": "Consultants"
+ },
+ "auth.or": {
+  "az": "və ya öz hesabınla",
+  "ru": "или со своим аккаунтом",
+  "en": "or use your own account"
+ },
+ "auth.logout": {
+  "az": "Çıxış",
+  "ru": "Выйти",
+  "en": "Log out"
+ },
+ "auth.plan": {
+  "az": "Plan",
+  "ru": "Тариф",
+  "en": "Plan"
+ },
+ "auth.renews": {
+  "az": "Yenilənmə tarixi",
+  "ru": "Продлится",
+  "en": "Renews on"
+ },
+ "auth.change": {
+  "az": "Planı dəyiş",
+  "ru": "Сменить тариф",
+  "en": "Change plan"
+ },
+ "auth.hello": {
+  "az": "Salam,",
+  "ru": "Привет,",
+  "en": "Hi,"
+ },
+ "console.title": {
+  "az": "Sorğular",
+  "ru": "Обращения",
+  "en": "Inbox"
+ },
+ "console.lead": {
+  "az": "Sizə gələn suallar. Üzvün yalnız ləqəbini və yaş qrupunu görürsünüz.",
+  "ru": "Вопросы, адресованные вам. Вы видите только ник и возрастную группу.",
+  "en": "Questions sent to you. You only see a nickname and an age group."
+ },
+ "console.empty": {
+  "az": "Hələ sorğu yoxdur.",
+  "ru": "Обращений пока нет.",
+  "en": "No questions yet."
+ },
+ "console.age.under_14": {
+  "az": "14-dən kiçik",
+  "ru": "младше 14",
+  "en": "under 14"
+ },
+ "console.age.14_17": {
+  "az": "14–17",
+  "ru": "14–17",
+  "en": "14–17"
+ },
+ "console.age.adult": {
+  "az": "18+",
+  "ru": "18+",
+  "en": "18+"
+ },
+ "footer.line": {
+  "az": "Baji tibbi diaqnoz qoymur. Kitabxana nümayiş üçün hazırlanıb və hələ həkimlər tərəfindən yoxlanılmayıb.",
+  "ru": "Baji не ставит диагнозы. Библиотека подготовлена для демо и ещё не проверена врачами.",
+  "en": "Baji does not diagnose. The library was prepared for this demo and has not yet been reviewed by doctors."
+ },
+ "footer.help": {
+  "az": "Təcili kömək",
+  "ru": "Срочная помощь",
+  "en": "Urgent help"
+ },
+ "footer.clinics": {
+  "az": "Klinikalar",
+  "ru": "Клиники",
+  "en": "Clinics"
+ },
+ "footer.plans": {
+  "az": "Planlar",
+  "ru": "Тарифы",
+  "en": "Plans"
+ },
+ "footer.terms": {
+  "az": "İstifadə şərtləri",
+  "ru": "Условия использования",
+  "en": "Terms of Service"
+ },
+ "footer.privacy": {
+  "az": "Məxfilik siyasəti",
+  "ru": "Политика конфиденциальности",
+  "en": "Privacy Policy"
+ },
+ "notFound": {
+  "az": "Bu səhifə yoxdur.",
+  "ru": "Такой страницы нет.",
+  "en": "This page doesn't exist."
+ },
+ "back": {
+  "az": "Bələdçiyə qayıt",
+  "ru": "Вернуться в гид",
+  "en": "Back to the guide"
+ },
+ "legalDraft": {
+  "az": "Bu, sahibkarlıq dərsi üçün hazırlanmış nümayiş versiyasıdır. Sənəd layihədir, hüquqşünas tərəfindən yoxlanılmayıb. Burada real şəxsi və ya sağlamlıq məlumatı yazma.",
+  "ru": "Это демоверсия, подготовленная для курса по предпринимательству. Документ является черновиком и не проверен юристом. Не вводите здесь настоящие личные данные или сведения о здоровье.",
+  "en": "This is a demo built for an entrepreneurship class. This document is a draft and has not been reviewed by a lawyer. Please don't enter real personal or health details."
+ },
+ "nav.profile": {
+  "az": "Profil",
+  "ru": "Профиль",
+  "en": "Profile"
+ },
+ "auth.profileTitle": {
+  "az": "Profil",
+  "ru": "Профиль",
+  "en": "Profile"
+ },
+ "auth.photo": {
+  "az": "Profil şəkli",
+  "ru": "Фото профиля",
+  "en": "Profile photo"
+ },
+ "auth.photoHint": {
+  "az": "İstəyə bağlıdır və yalnız sənə görünür. Üzünü göstərən şəkil lazım deyil.",
+  "ru": "Необязательно, его видишь только ты. Фото с лицом не нужно.",
+  "en": "Optional, and only you can see it. It doesn't need to show your face."
+ },
+ "auth.photoChange": {
+  "az": "Şəkli dəyiş",
+  "ru": "Изменить фото",
+  "en": "Change photo"
+ },
+ "auth.photoRemove": {
+  "az": "Şəkli sil",
+  "ru": "Удалить фото",
+  "en": "Remove photo"
+ },
+ "auth.photoBad": {
+  "az": "Bu şəkli yükləmək olmadı. JPG və ya PNG sına.",
+  "ru": "Не удалось загрузить. Попробуй JPG или PNG.",
+  "en": "That image didn't upload. Try a JPG or PNG."
+ },
+ "auth.details": {
+  "az": "Şəxsi məlumatlar",
+  "ru": "Личные данные",
+  "en": "Personal details"
+ },
+ "auth.language": {
+  "az": "Dil",
+  "ru": "Язык",
+  "en": "Language"
+ },
+ "auth.save": {
+  "az": "Yadda saxla",
+  "ru": "Сохранить",
+  "en": "Save"
+ },
+ "auth.saved": {
+  "az": "Yadda saxlandı.",
+  "ru": "Сохранено.",
+  "en": "Saved."
+ },
+ "auth.passwordTitle": {
+  "az": "Şifrəni dəyiş",
+  "ru": "Сменить пароль",
+  "en": "Change password"
+ },
+ "auth.currentPassword": {
+  "az": "Hazırkı şifrə",
+  "ru": "Текущий пароль",
+  "en": "Current password"
+ },
+ "auth.newPassword": {
+  "az": "Yeni şifrə",
+  "ru": "Новый пароль",
+  "en": "New password"
+ },
+ "auth.wrongPassword": {
+  "az": "Hazırkı şifrə səhvdir.",
+  "ru": "Текущий пароль неверный.",
+  "en": "Your current password is wrong."
+ },
+ "auth.demoLocked": {
+  "az": "Demo hesabda e-poçt və şifrə dəyişmir, çünki hesab ortaqdır.",
+  "ru": "В демо-аккаунте почта и пароль не меняются: аккаунт общий.",
+  "en": "Demo accounts are shared, so their email and password can't be changed."
+ },
+ "auth.dangerTitle": {
+  "az": "Hesabı silmək",
+  "ru": "Удаление аккаунта",
+  "en": "Delete account"
+ },
+ "tracker.title": {
+  "az": "Aybaşı təqvimi",
+  "ru": "Календарь месячных",
+  "en": "Period tracker"
+ },
+ "tracker.lead": {
+  "az": "Aybaşını qeyd et, növbətisinin nə vaxt gələcəyini gör. Pulsuzdur.",
+  "ru": "Отмечай месячные и смотри, когда начнутся следующие. Бесплатно.",
+  "en": "Log your period and see when the next one is due. It's free."
+ },
+ "tracker.guest": {
+  "az": "Təqvimdən istifadə etmək üçün pulsuz hesab aç. Tarixlərin hesabında saxlanılır.",
+  "ru": "Создай бесплатный аккаунт, чтобы пользоваться календарём. Даты хранятся в твоём аккаунте.",
+  "en": "Create a free account to use the tracker. Your dates are saved to your account."
+ },
+ "tracker.next": {
+  "az": "Növbəti aybaşı",
+  "ru": "Следующие месячные",
+  "en": "Next period"
+ },
+ "tracker.inDays": {
+  "az": "{n} gün sonra",
+  "ru": "через {n} дн.",
+  "en": "in {n} days"
+ },
+ "tracker.dueToday": {
+  "az": "Bu gün gözlənilir",
+  "ru": "Ожидаются сегодня",
+  "en": "Due today"
+ },
+ "tracker.late": {
+  "az": "{n} gün gecikir",
+  "ru": "Задержка {n} дн.",
+  "en": "{n} days late"
+ },
+ "tracker.noData": {
+  "az": "Aybaşının başladığı günü seç, hesablayaq.",
+  "ru": "Выбери день начала месячных, и мы посчитаем.",
+  "en": "Pick the day your period started and we'll work it out."
+ },
+ "tracker.cycle": {
+  "az": "Orta dövr",
+  "ru": "Средний цикл",
+  "en": "Average cycle"
+ },
+ "tracker.length": {
+  "az": "Orta aybaşı",
+  "ru": "Средняя длительность",
+  "en": "Average period"
+ },
+ "tracker.days": {
+  "az": "gün",
+  "ru": "дн.",
+  "en": "days"
+ },
+ "tracker.estimated": {
+  "az": "Bu, standart hesablamadır. İki aybaşı qeyd etdikdən sonra öz dövrünə əsaslanacaq.",
+  "ru": "Это стандартный расчёт. После двух отметок он будет основан на твоём цикле.",
+  "en": "This is a standard estimate. After two logged periods it uses your own cycle."
+ },
+ "tracker.legendPeriod": {
+  "az": "Aybaşı",
+  "ru": "Месячные",
+  "en": "Period"
+ },
+ "tracker.legendPredicted": {
+  "az": "Proqnoz",
+  "ru": "Прогноз",
+  "en": "Predicted"
+ },
+ "tracker.markStart": {
+  "az": "Aybaşı bu gün başladı",
+  "ru": "Месячные начались в этот день",
+  "en": "Period started this day"
+ },
+ "tracker.markEnd": {
+  "az": "Aybaşı bu gün bitdi",
+  "ru": "Месячные закончились в этот день",
+  "en": "Period ended this day"
+ },
+ "tracker.remove": {
+  "az": "Bu aybaşı qeydini sil",
+  "ru": "Удалить эту запись",
+  "en": "Delete this entry"
+ },
+ "tracker.futureDay": {
+  "az": "Gələcək günləri qeyd etmək olmur.",
+  "ru": "Будущие дни отмечать нельзя.",
+  "en": "You can't log days in the future."
+ },
+ "tracker.problem": {
+  "az": "Bu tarixi saxlamaq olmadı. Başqa qeydlə üst-üstə düşməməlidir.",
+  "ru": "Не удалось сохранить дату. Она не должна пересекаться с другой записью.",
+  "en": "That date couldn't be saved. It can't overlap another entry."
+ },
+ "tracker.note": {
+  "az": "Proqnoz təxminidir. İlk illərdə dövr qeyri-müntəzəm ola bilər, bu normaldır. Təqvim hamiləlikdən qorunma üsulu deyil.",
+  "ru": "Прогноз приблизительный. В первые годы цикл может быть нерегулярным, это нормально. Календарь не защищает от беременности.",
+  "en": "Predictions are estimates. Cycles are often irregular in the first years, and that's normal. This is not a way to prevent pregnancy."
+ },
+ "tracker.privacy": {
+  "az": "Tarixləri məsləhətçilər görmür. Hesabını siləndə onlar da silinir.",
+  "ru": "Консультанты не видят эти даты. При удалении аккаунта они тоже удаляются.",
+  "en": "Consultants can't see your dates, and they're deleted with your account."
+ },
+ "nav.tracker": {
+  "az": "Təqvim",
+  "ru": "Календарь",
+  "en": "Tracker"
+ },
+ "plans.rows.tracker": {
+  "az": "Aybaşı təqvimi",
+  "ru": "Календарь месячных",
+  "en": "Period tracker"
+ },
+ "tracker.monthsTitle": {
+  "az": "Yanvar,Fevral,Mart,Aprel,May,İyun,İyul,Avqust,Sentyabr,Oktyabr,Noyabr,Dekabr",
+  "ru": "Январь,Февраль,Март,Апрель,Май,Июнь,Июль,Август,Сентябрь,Октябрь,Ноябрь,Декабрь",
+  "en": "January,February,March,April,May,June,July,August,September,October,November,December"
+ },
+ "tracker.monthsDate": {
+  "az": "yanvar,fevral,mart,aprel,may,iyun,iyul,avqust,sentyabr,oktyabr,noyabr,dekabr",
+  "ru": "января,февраля,марта,апреля,мая,июня,июля,августа,сентября,октября,ноября,декабря",
+  "en": "January,February,March,April,May,June,July,August,September,October,November,December"
+ },
+ "tracker.weekdays": {
+  "az": "B.e.,Ç.a.,Ç.,C.a.,C.,Ş.,B.",
+  "ru": "Пн,Вт,Ср,Чт,Пт,Сб,Вс",
+  "en": "Mon,Tue,Wed,Thu,Fri,Sat,Sun"
+ },
+ "ask.anon": {
+  "az": "Anonim yaz",
+  "ru": "Написать анонимно",
+  "en": "Ask anonymously"
+ },
+ "ask.anonHint": {
+  "az": "Məsləhətçi ləqəbini görməyəcək, yalnız yaş qrupunu.",
+  "ru": "Консультант не увидит ник, только возрастную группу.",
+  "en": "The consultant won't see your nickname, only your age group."
+ },
+ "ask.anonName": {
+  "az": "Anonim",
+  "ru": "Аноним",
+  "en": "Anonymous"
+ },
+ "ask.hello": {
+  "az": "Sualını yaz və göndər. Məsləhətçi cavab verəcək.",
+  "ru": "Напиши вопрос и отправь. Консультант ответит.",
+  "en": "Type your question and send it. A consultant will reply."
+ },
+ "ask.meanwhile": {
+  "az": "Cavab gözləyərkən bunlara bax:",
+  "ru": "Пока ждёшь ответ, посмотри:",
+  "en": "While you wait, these might help:"
+ },
+ "ask.newChat": {
+  "az": "Söhbəti bitir",
+  "ru": "Завершить чат",
+  "en": "End chat"
+ },
+ "ask.anyone": {
+  "az": "İlk boş məsləhətçi",
+  "ru": "Первый свободный консультант",
+  "en": "First available consultant"
+ },
+ "myth.title": {
+  "az": "Mif, yoxsa fakt?",
+  "ru": "Миф или факт?",
+  "en": "Myth or fact?"
+ },
+ "myth.lead": {
+  "az": "Hamının eşitdiyi sözlər. Sən necə bilirsən?",
+  "ru": "Все это слышали. А ты как думаешь?",
+  "en": "Things everyone has heard. What do you think?"
+ },
+ "myth.isMyth": {
+  "az": "Mif",
+  "ru": "Миф",
+  "en": "Myth"
+ },
+ "myth.isFact": {
+  "az": "Fakt",
+  "ru": "Факт",
+  "en": "Fact"
+ },
+ "myth.right": {
+  "az": "Düz tapdın!",
+  "ru": "Верно!",
+  "en": "You got it!"
+ },
+ "myth.wrong": {
+  "az": "Bu dəfə yox.",
+  "ru": "Не совсем.",
+  "en": "Not this time."
+ },
+ "myth.saysMyth": {
+  "az": "Bu mifdir.",
+  "ru": "Это миф.",
+  "en": "It's a myth."
+ },
+ "myth.saysFact": {
+  "az": "Bu faktdır.",
+  "ru": "Это факт.",
+  "en": "It's a fact."
+ },
+ "myth.next": {
+  "az": "Növbəti",
+  "ru": "Дальше",
+  "en": "Next"
+ },
+ "myth.read": {
+  "az": "Ətraflı oxu",
+  "ru": "Читать подробнее",
+  "en": "Read more"
+ },
+ "myth.score": {
+  "az": "{n} / {total}",
+  "ru": "{n} / {total}",
+  "en": "{n} / {total}"
+ },
+ "myth.endText": {
+  "az": "Belə şeylər bələdçidə daha çoxdur.",
+  "ru": "В гиде таких вещей ещё больше.",
+  "en": "There's plenty more like this in the guide."
+ },
+ "myth.more": {
+  "az": "Bələdçini aç",
+  "ru": "Открыть гид",
+  "en": "Open the guide"
+ },
+ "myth.again": {
+  "az": "Yenidən oyna",
+  "ru": "Сыграть ещё",
+  "en": "Play again"
+ }
+}

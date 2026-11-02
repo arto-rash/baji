@@ -1,0 +1,192 @@
+{
+ "slug": "hair-and-style",
+ "order": 2,
+ "audience": "all",
+ "title": {
+  "az": "Saç, dəri və görünüş",
+  "ru": "Волосы, кожа и стиль",
+  "en": "Hair, skin and style"
+ },
+ "intro": {
+  "az": "Hörüklər, səhər üçün tez saç düzümləri, sadə dəri baxımı və ilk makiyaj. Böyük bacının sənə güzgü qarşısında göstərəcəyi hər şey.",
+  "ru": "Косы, быстрые причёски на утро, простой уход за кожей и первый макияж. Всё, что старшая сестра показала бы тебе у зеркала.",
+  "en": "Braids, quick morning hairstyles, simple skin care and first make-up. Everything a big sister would show you at the mirror."
+ },
+ "articles": [
+  {
+   "slug": "three-strand-braid",
+   "minutes": 3,
+   "tier": "free",
+   "title": {
+    "az": "Adi hörük necə hörülür",
+    "ru": "Как заплести обычную косу",
+    "en": "How to do a classic braid"
+   },
+   "summary": {
+    "az": "Üç tutam, bir ritm. Bir neçə dəfə məşq etsən, əlin özü öyrənəcək.",
+    "ru": "Три пряди и один ритм. Несколько попыток, и руки запомнят сами.",
+    "en": "Three strands, one rhythm. Practise a few times and your hands will learn it."
+   },
+   "body": {
+    "az": "Adi hörük bütün başqa hörüklərin əsasıdır. Onu öyrənsən, qalanı asan olacaq. Əvvəlcə saçını yaxşı dara, dolaşıq saç hörülmür.\n\n## Addım-addım\n\n- Saçını geriyə və ya bir çiyninin üstünə topla.\n- Üç bərabər tutama ayır: sol, orta, sağ.\n- Sol tutamı ortanın üstündən keçir. İndi o orta tutamdır.\n- Sağ tutamı yeni ortanın üstündən keçir.\n- Eyni qaydanı sona qədər təkrar et: sol, sağ, sol, sağ.\n- Ucuna saç lastiki tax.\n\n## Kiçik sirlər\n\nTutamları bərabər dartsan, hörük səliqəli olar. Çox bərk dartma, başın ağrıya bilər. Daha dolğun görünsün deyə, sonda hörüyün kənarlarını barmaqlarınla yavaşca çək. Saçın sürüşkəndirsə, azca nəmləndir.",
+    "ru": "Обычная коса лежит в основе всех остальных. Освоишь её, и дальше будет легко. Сначала хорошо расчеши волосы: спутанные пряди не заплетаются.\n\n## Шаг за шагом\n\n- Собери волосы назад или перекинь на одно плечо.\n- Раздели на три равные пряди: левая, средняя, правая.\n- Перекинь левую прядь через среднюю. Теперь она средняя.\n- Перекинь правую прядь через новую среднюю.\n- Повторяй до конца: левая, правая, левая, правая.\n- Закрепи кончик резинкой.\n\n## Маленькие секреты\n\nНатягивай пряди одинаково, и коса будет ровной. Не затягивай слишком сильно, иначе заболит голова. Чтобы коса казалась пышнее, в конце слегка вытяни её края пальцами. Если волосы скользят, чуть-чуть их смочи.",
+    "en": "A classic braid is the base of every other braid. Learn this one and the rest get easier. Brush your hair well first, because tangles won't braid.\n\n## Step by step\n\n- Gather your hair behind you or over one shoulder.\n- Split it into three equal strands: left, middle, right.\n- Cross the left strand over the middle. It is now the middle strand.\n- Cross the right strand over the new middle.\n- Keep repeating to the end: left, right, left, right.\n- Tie the end with a hair tie.\n\n## Small secrets\n\nPull the strands evenly and the braid stays neat. Don't pull too hard or your head will ache. For a fuller look, gently tug the edges of the braid with your fingers at the end. If your hair is slippery, dampen it slightly."
+   },
+   "see_doctor": {
+    "az": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "slug": "french-braid",
+   "minutes": 4,
+   "tier": "free",
+   "title": {
+    "az": "Fransız hörüyü",
+    "ru": "Французская коса",
+    "en": "The French braid"
+   },
+   "summary": {
+    "az": "Adi hörük kimidir, sadəcə hər addımda yeni saç əlavə edirsən.",
+    "ru": "Как обычная коса, только на каждом шаге ты добавляешь новые волосы.",
+    "en": "It works like a classic braid, but you add new hair at every step."
+   },
+   "body": {
+    "az": "Fransız hörüyü başın üstündən başlayır və saçı bütün gün səliqəli saxlayır. İdman və məktəb üçün çox rahatdır.\n\n## Addım-addım\n\n- Saçını dara və alnının üstündən bir tutam götür.\n- Onu üç bərabər hissəyə ayır və adi hörük kimi bir dəfə hör.\n- Sol tutamı ortaya keçirməzdən əvvəl sol tərəfdən bir az boş saç götürüb ona qat.\n- Sağ tərəfdə də eyni şeyi et.\n- Boynuna çatana qədər hər addımda saç əlavə et.\n- Qalan saçı adi hörüklə bitir və lastik tax.\n\n## Alınmasa\n\nİlk dəfə əllərin yorulacaq, bu normaldır. Əvvəl dostunun və ya bacının saçında məşq et, başqasının saçını görmək daha asandır. Əlavə etdiyin tutamlar nazik və bərabər olsun.",
+    "ru": "Французская коса начинается от макушки и весь день держит волосы аккуратно. Очень удобно для спорта и школы.\n\n## Шаг за шагом\n\n- Расчеши волосы и возьми прядь надо лбом.\n- Раздели её на три равные части и сделай один шаг обычной косы.\n- Прежде чем перекинуть левую прядь, добавь к ней немного свободных волос слева.\n- То же самое сделай справа.\n- Добавляй волосы на каждом шаге, пока не дойдёшь до шеи.\n- Оставшиеся волосы заплети обычной косой и закрепи резинкой.\n\n## Если не получается\n\nВ первый раз руки устанут, это нормально. Сначала потренируйся на подруге или сестре: на чужой голове всё видно. Добавляй тонкие и равные пряди.",
+    "en": "A French braid starts at the top of your head and keeps your hair tidy all day. It's great for sport and school.\n\n## Step by step\n\n- Brush your hair and take a section above your forehead.\n- Split it into three equal parts and do one step of a classic braid.\n- Before crossing the left strand, add a little loose hair from the left side to it.\n- Do the same on the right.\n- Keep adding hair at every step until you reach your neck.\n- Finish the rest as a classic braid and tie it off.\n\n## If it isn't working\n\nYour arms will get tired the first time, and that's normal. Practise on a friend or sister first, because it's easier to see on someone else. Keep the strands you add thin and even."
+   },
+   "see_doctor": {
+    "az": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "slug": "five-minute-school-hairstyles",
+   "minutes": 3,
+   "tier": "free",
+   "title": {
+    "az": "Məktəb üçün 5 dəqiqəlik saç düzümləri",
+    "ru": "Причёски в школу за 5 минут",
+    "en": "Five-minute hairstyles for school"
+   },
+   "summary": {
+    "az": "Səhər vaxtın azdırsa, bu dörd saç düzümü kifayətdir.",
+    "ru": "Если утром мало времени, этих четырёх причёсок хватит.",
+    "en": "Short on time in the morning? These four are all you need."
+   },
+   "body": {
+    "az": "Gözəl saç düzümü üçün erkən durmaq lazım deyil. Lazım olan bir daraq, iki lastik və bir neçə sancaqdır.\n\n## Dörd asan variant\n\n- Hündür quyruq: başını azca aşağı əy, saçı topla və lastik tax.\n- Yarım topuz: yuxarı hissəni götür, burub lastiklə bağla, qalanını açıq saxla.\n- İki hörük: saçı ortadan ayır və hər tərəfi ayrıca hör.\n- Yan hörük: bütün saçı bir çiyninə gətir və adi hörük hör.\n\n## Saçına yaxşı bax\n\nHər gün eyni yerdən bərk bağlama, saç orada qırıla bilər. Yaş saçı sıx bağlama. Metal hissəsi olmayan yumşaq lastiklər seç.",
+    "ru": "Чтобы красиво уложить волосы, не нужно вставать рано. Хватит расчёски, двух резинок и пары шпилек.\n\n## Четыре простых варианта\n\n- Высокий хвост: чуть наклони голову вниз, собери волосы и закрепи резинкой.\n- Полупучок: возьми верхнюю часть, скрути и закрепи, остальное оставь распущенным.\n- Две косы: сделай ровный пробор и заплети каждую сторону отдельно.\n- Коса набок: перекинь все волосы на одно плечо и заплети обычную косу.\n\n## Береги волосы\n\nНе затягивай каждый день в одном и том же месте, там волосы могут ломаться. Не завязывай туго мокрые волосы. Выбирай мягкие резинки без металла.",
+    "en": "You don't need to get up early for nice hair. A comb, two hair ties and a few pins will do.\n\n## Four easy options\n\n- High ponytail: tip your head down a little, gather your hair and tie it.\n- Half bun: take the top section, twist it and tie it, and leave the rest down.\n- Two braids: part your hair in the middle and braid each side.\n- Side braid: bring all your hair over one shoulder and do a classic braid.\n\n## Look after your hair\n\nDon't tie it tightly in the same spot every day, because it can snap there. Don't tie wet hair tightly. Choose soft ties with no metal part."
+   },
+   "see_doctor": {
+    "az": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "slug": "washing-and-caring-for-hair",
+   "minutes": 3,
+   "tier": "free",
+   "title": {
+    "az": "Saçı necə yumalı və ona necə baxmalı",
+    "ru": "Как мыть волосы и ухаживать за ними",
+    "en": "Washing and caring for your hair"
+   },
+   "summary": {
+    "az": "Yetkinlik dövründə saç dəyişir. Sadə qaydalar onu sağlam saxlayır.",
+    "ru": "В подростковом возрасте волосы меняются. Простые правила сохранят их здоровыми.",
+    "en": "Hair changes in your teens. A few simple habits keep it healthy."
+   },
+   "body": {
+    "az": "Yeniyetməlikdə saçın daha tez yağlana bilər. Bu, çirkli olduğun demək deyil, hormonlar belə işləyir.\n\n## Yuma\n\n- Saçın yağlananda yu, bəzilərinə hər gün, bəzilərinə həftədə iki dəfə lazımdır.\n- Şampunu kökə, balzamı isə uclara sür.\n- İsti yox, ilıq su istifadə et.\n- Dəsmalla bərk ovma, sıxıb qurut.\n\n## Daramaq\n\nYaş saç daha tez qırılır. Geniş dişli daraqla uclardan başla və yavaş-yavaş yuxarı qalx.\n\n## İstilik və boya\n\nÜtü və fen saçı qurudur. Tez-tez istifadə etmə, ən aşağı istilikdən başla. Saçı boyamazdan əvvəl valideyninlə danış, çünki bəzi boyalar qıcıqlanma yaradır.",
+    "ru": "В подростковом возрасте волосы могут быстрее жирнеть. Это не значит, что ты грязная, просто так работают гормоны.\n\n## Мытьё\n\n- Мой волосы, когда они загрязнились: кому-то нужно каждый день, кому-то два раза в неделю.\n- Шампунь наноси на корни, бальзам на кончики.\n- Используй тёплую, а не горячую воду.\n- Не три полотенцем, а промакивай.\n\n## Расчёсывание\n\nМокрые волосы ломаются легче. Начинай с кончиков широкой расчёской и понемногу поднимайся вверх.\n\n## Утюжок и краска\n\nУтюжок и фен сушат волосы. Не пользуйся ими часто и начинай с самой низкой температуры. Прежде чем красить волосы, поговори с родителями: некоторые краски вызывают раздражение.",
+    "en": "Your hair may get greasy faster in your teens. That doesn't mean you're dirty, it's just hormones at work.\n\n## Washing\n\n- Wash it when it needs it. Some people need every day, others twice a week.\n- Put shampoo on the roots and conditioner on the ends.\n- Use warm water, not hot.\n- Press with a towel instead of rubbing.\n\n## Brushing\n\nWet hair snaps more easily. Start at the ends with a wide comb and work your way up slowly.\n\n## Heat and dye\n\nStraighteners and dryers dry your hair out. Don't use them often and start on the lowest heat. Talk to a parent before dyeing, because some dyes irritate the skin."
+   },
+   "see_doctor": {
+    "az": "Saçın dəstə-dəstə tökülürsə, başında qızartı, yara və ya çox qaşınma varsa, həkimə müraciət et.",
+    "ru": "Если волосы выпадают прядями, а на голове есть покраснение, ранки или сильный зуд, обратись к врачу.",
+    "en": "See a doctor if your hair falls out in clumps or your scalp is red, sore or very itchy."
+   }
+  },
+  {
+   "slug": "simple-skin-routine",
+   "minutes": 3,
+   "tier": "free",
+   "title": {
+    "az": "Sadə dəri baxımı: üç addım",
+    "ru": "Простой уход за кожей: три шага",
+    "en": "A simple skin routine: three steps"
+   },
+   "summary": {
+    "az": "On məhsul lazım deyil. Təmizləmək, nəmləndirmək və günəşdən qorumaq kifayətdir.",
+    "ru": "Десять средств не нужны. Достаточно очищать, увлажнять и защищать от солнца.",
+    "en": "You don't need ten products. Clean, moisturise and protect from the sun."
+   },
+   "body": {
+    "az": "Sosial şəbəkələrdə gördüyün uzun baxım qaydaları yeniyetmə dərisinə lazım deyil, bəzən hətta zərər verir.\n\n## Üç addım\n\n- Təmizlə: səhər və axşam yumşaq təmizləyici ilə üzünü yu.\n- Nəmləndir: dərin yağlı olsa belə, yüngül krem istifadə et.\n- Qoru: gündüz SPF 30 və ya daha yüksək günəş kremi sür.\n\n## Nə etməməli\n\n- Sızanaqları sıxma, iz qala bilər.\n- Diş pastası sürmə, dərini qıcıqlandırır.\n- Böyüklər üçün olan güclü turşuları və retinolu özbaşına istifadə etmə.\n- Yatmazdan əvvəl makiyajı mütləq təmizlə.\n\nYeni məhsulu əvvəl qolunun içində sınaq.",
+    "ru": "Длинные уходовые ритуалы из соцсетей подростковой коже не нужны, а иногда даже вредят.\n\n## Три шага\n\n- Очищай: утром и вечером умывайся мягким средством.\n- Увлажняй: даже если кожа жирная, используй лёгкий крем.\n- Защищай: днём наноси солнцезащитный крем SPF 30 или выше.\n\n## Чего не делать\n\n- Не выдавливай прыщи, могут остаться следы.\n- Не мажь зубной пастой, она раздражает кожу.\n- Не используй сильные кислоты и ретинол для взрослых без совета врача.\n- Обязательно смывай макияж перед сном.\n\nНовое средство сначала проверь на внутренней стороне руки.",
+    "en": "The long routines you see on social media aren't needed for teen skin, and sometimes do harm.\n\n## Three steps\n\n- Clean: wash your face morning and night with a mild cleanser.\n- Moisturise: use a light cream, even if your skin is oily.\n- Protect: wear SPF 30 or higher during the day.\n\n## What to avoid\n\n- Don't squeeze spots, because they can scar.\n- Don't use toothpaste, because it irritates skin.\n- Don't use strong adult acids or retinol without a doctor's advice.\n- Always take off make-up before bed.\n\nTest any new product on the inside of your arm first."
+   },
+   "see_doctor": {
+    "az": "Sızanaqlar ağrılıdırsa, iz qoyursa və ya özünə inamına təsir edirsə, dermatoloqa müraciət et. Müalicə var.",
+    "ru": "Если прыщи болят, оставляют следы или мешают чувствовать себя уверенно, обратись к дерматологу. Это лечится.",
+    "en": "See a dermatologist if your spots are painful, leave marks or knock your confidence. There are good treatments."
+   }
+  },
+  {
+   "slug": "staying-fresh",
+   "minutes": 2,
+   "tier": "free",
+   "title": {
+    "az": "Təmiz və təravətli qalmaq",
+    "ru": "Как оставаться свежей",
+    "en": "Staying fresh"
+   },
+   "summary": {
+    "az": "Yetkinlik dövründə tər iyi dəyişir. Bunun asan həlli var.",
+    "ru": "В подростковом возрасте запах пота меняется. Это легко решается.",
+    "en": "Sweat starts to smell different in your teens. It's easy to deal with."
+   },
+   "body": {
+    "az": "Yetkinlik dövründə tər vəziləri daha fəal işləyir. Bu, hamıda olur və utanılası bir şey deyil.\n\n## Gündəlik vərdişlər\n\n- Hər gün və ya idmandan sonra duş al.\n- Təmiz alt paltarı və corab geyin.\n- Dezodorantı təmiz, quru dəriyə sür.\n- Pambıq paltar seç, o, dərinin nəfəs almasına imkan verir.\n\n## Çantada saxla\n\nKiçik dezodorant, yaş salfet və ehtiyat corab məktəb günü üçün kifayətdir. Ətri çox vurma, bəzi sinif yoldaşlarının başı ağrıya bilər.",
+    "ru": "В подростковом возрасте потовые железы работают активнее. Так бывает у всех, и стыдиться тут нечего.\n\n## Каждый день\n\n- Принимай душ каждый день или после спорта.\n- Надевай чистое бельё и носки.\n- Наноси дезодорант на чистую сухую кожу.\n- Выбирай хлопок, в нём кожа дышит.\n\n## Что носить в сумке\n\nМаленького дезодоранта, влажных салфеток и запасных носков хватит на школьный день. Не переусердствуй с духами: у кого-то из класса может заболеть голова.",
+    "en": "Your sweat glands get busier in your teens. It happens to everyone and there's nothing to be embarrassed about.\n\n## Every day\n\n- Shower daily or after sport.\n- Wear clean underwear and socks.\n- Put deodorant on clean, dry skin.\n- Choose cotton, because it lets your skin breathe.\n\n## Keep in your bag\n\nA small deodorant, wet wipes and spare socks will get you through a school day. Go easy on perfume, because it can give classmates a headache."
+   },
+   "see_doctor": {
+    "az": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "slug": "first-makeup-and-nails",
+   "minutes": 3,
+   "tier": "plus",
+   "title": {
+    "az": "İlk makiyaj və dırnaqlar",
+    "ru": "Первый макияж и ногти",
+    "en": "First make-up and nails"
+   },
+   "summary": {
+    "az": "Makiyaj oyun kimi olmalıdır, məcburiyyət yox. Sadədən başla.",
+    "ru": "Макияж должен быть игрой, а не обязанностью. Начни с простого.",
+    "en": "Make-up should feel like play, not a duty. Start simple."
+   },
+   "body": {
+    "az": "Makiyaj etmək məcburi deyil. Xoşuna gəlirsə, sadə başla və valideyninlə, məktəbin qaydaları ilə razılaş.\n\n## Yaxşı başlanğıc\n\n- Dodaq balzamı və ya açıq rəngli parıltı.\n- Bir az tuş, yalnız kirpiklərin ucuna.\n- Yüngül qızartı.\n\n## Gigiyena\n\n- Tuşu, dodaq boyasını heç kimlə bölüşmə.\n- Tuşu üç aydan sonra at.\n- Fırçaları həftədə bir yu.\n- Yatmazdan əvvəl hər şeyi təmizlə.\n\n## Dırnaqlar\n\nDırnaqları eyni istiqamətdə yuvarlaq formada törpülə. Dəricikləri kəsmə. Lakı aseton olmayan silici ilə təmizlə və ara-sıra dırnaqlara lakdan fasilə ver.",
+    "ru": "Макияж не обязателен. Если нравится, начни с простого и договорись с родителями и школьными правилами.\n\n## Хорошее начало\n\n- Бальзам или светлый блеск для губ.\n- Немного туши, только на кончики ресниц.\n- Лёгкие румяна.\n\n## Гигиена\n\n- Не делись тушью и помадой.\n- Выбрасывай тушь через три месяца.\n- Мой кисти раз в неделю.\n- Перед сном смывай всё.\n\n## Ногти\n\nПодпиливай ногти в одном направлении, придавая круглую форму. Не срезай кутикулу. Лак снимай средством без ацетона и иногда давай ногтям отдохнуть.",
+    "en": "Make-up is never required. If you enjoy it, start simple and agree it with your parents and your school's rules.\n\n## A good start\n\n- Lip balm or a light gloss.\n- A little mascara, just on the tips.\n- A touch of blush.\n\n## Hygiene\n\n- Never share mascara or lipstick.\n- Throw mascara away after three months.\n- Wash brushes once a week.\n- Take everything off before bed.\n\n## Nails\n\nFile your nails in one direction into a round shape. Don't cut your cuticles. Use an acetone-free remover and give your nails a break from polish now and then."
+   },
+   "see_doctor": {
+    "az": "",
+    "ru": "",
+    "en": ""
+   }
+  }
+ ]
+}
