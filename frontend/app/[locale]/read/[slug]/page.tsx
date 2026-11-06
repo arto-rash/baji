@@ -13,7 +13,7 @@ type Props = { params: Promise<{ locale: string; slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const { data } = await fetchOptional<Article>(`articles/${encodeURIComponent(slug)}`, locale as Locale);
-  return data ? { title: data.title, description: data.summary } : {};
+  return data ? { title: data.title, description: data.summary, openGraph: { type: "article", title: data.title, description: data.summary }, twitter: { title: data.title, description: data.summary } } : {};
 }
 
 export default async function Read({ params }: Props) {

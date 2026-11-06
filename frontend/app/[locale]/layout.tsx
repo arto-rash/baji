@@ -5,6 +5,7 @@ import "../globals.css";
 import { BRAND, isLocale } from "@/lib/config";
 import { applyOverrides, dict, type UiOverrides } from "@/lib/i18n";
 import { fetchMe, fetchOptional } from "@/lib/api";
+import { localePaths, ogLocale, siteUrl } from "@/lib/site";
 import { ChatWidget } from "@/components/ChatWidget";
 import { Motion } from "@/components/Motion";
 import { UiText } from "@/components/UiText";
@@ -20,7 +21,17 @@ export const viewport: Viewport = { themeColor: "#fbf2ee" };
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
-  return { title: { default: `${BRAND} – ${dict[locale].meta}`, template: `%s · ${BRAND}` }, description: dict[locale].metaLong };
+  const title = `${BRAND} – ${dict[locale].meta}`;
+  const description = dict[locale].metaLong;
+  return {
+    metadataBase: await siteUrl(),
+    title: { default: title, template: `%s · ${BRAND}` },
+    description,
+    applicationName: BRAND,
+    openGraph: { type: "website", siteName: BRAND, title, description, locale: ogLocale[locale], url: localePaths("")[locale] },
+    twitter: { card: "summary_large_image", title, description },
+    appleWebApp: { title: BRAND, statusBarStyle: "default" },
+  };
 }
 
 export default async function Layout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
